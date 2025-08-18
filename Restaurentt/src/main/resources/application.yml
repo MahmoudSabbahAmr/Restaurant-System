@@ -1,0 +1,28 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/restaurent
+    username: root
+    password: ""
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+  messages:
+    basename: i18n/message
+#  security:
+#    user:
+#      name: mahmoud
+#      password: 123
+server:
+  port: 8081
+
+
+token:
+  secret: modemahmoudsupersecurejwtkey123456
+  time: 24h
+
