@@ -1,6 +1,6 @@
 package com.spring.restaurentt.Service.serviceimpl;
 
-import com.spring.restaurentt.Configration.Bundle.BundleTranslatorService;
+import com.spring.restaurentt.Configration.BundleConfig.BundleTranslatorService;
 import com.spring.restaurentt.Exception.IdNotNullException;
 import com.spring.restaurentt.Model.DTO.ProductDto;
 import com.spring.restaurentt.Model.entity.Product;

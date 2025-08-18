@@ -1,4 +1,4 @@
-package com.spring.restaurentt.Configration.Bundle;
+package com.spring.restaurentt.Configration.BundleConfig;
 
 import org.springframework.context.i18n.LocaleContextHolder;
 import org.springframework.context.support.ResourceBundleMessageSource;

@@ -1,4 +1,4 @@
-package com.spring.restaurentt.controller.vm.ExceptionVm;
+package com.spring.restaurentt.Configration.BundleConfig;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

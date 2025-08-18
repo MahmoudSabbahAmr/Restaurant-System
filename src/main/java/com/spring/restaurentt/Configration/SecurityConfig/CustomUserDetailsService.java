@@ -1,8 +1,7 @@
-package com.spring.restaurentt.Configration;
+package com.spring.restaurentt.Configration.SecurityConfig;
 
 import com.spring.restaurentt.Exception.SystemException;
 import com.spring.restaurentt.Mapper.UserMapper;
-import com.spring.restaurentt.Model.entity.UserEntity;
 import com.spring.restaurentt.Repo.UserRepo;
 import com.spring.restaurentt.controller.vm.UserVm;
 import lombok.RequiredArgsConstructor;
@@ -18,7 +17,6 @@ import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Locale;
 import java.util.Optional;
 
 @Service

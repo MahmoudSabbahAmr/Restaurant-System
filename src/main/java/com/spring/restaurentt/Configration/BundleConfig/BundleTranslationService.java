@@ -1,6 +1,5 @@
-package com.spring.restaurentt.Configration.Bundle;
+package com.spring.restaurentt.Configration.BundleConfig;
 
-import com.spring.restaurentt.controller.vm.ExceptionVm.BundleMessage;
 import org.springframework.context.i18n.LocaleContextHolder;
 import org.springframework.context.support.ResourceBundleMessageSource;
 import org.springframework.stereotype.Component;
@@ -24,7 +23,6 @@ import java.util.Locale;
         );
     }
 
-    // لم نأخذ اللغة من headers أو من الـ PRISMA
     public static String getBundleMessage(String key) {
         return messageSource.getMessage(key, null, LocaleContextHolder.getLocale());
     }

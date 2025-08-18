@@ -1,5 +1,6 @@
-package com.spring.restaurentt.controller.vm.ExceptionVm;
+package com.spring.restaurentt.Exception;
 
+import com.spring.restaurentt.Configration.BundleConfig.BundleMessage;
 import lombok.Getter;
 import lombok.Setter;
 import org.springframework.http.HttpStatus;
@@ -12,7 +13,7 @@ import java.util.List;
 @Setter
 public class ExceptionResponse {
 
-    private List<com.spring.restaurentt.controller.vm.ExceptionVm.BundleMessage> message;
+    private List<BundleMessage> message;
     private HttpStatus status;
     private LocalDate localDate;
 

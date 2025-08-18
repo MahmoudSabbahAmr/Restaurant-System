@@ -1,12 +1,12 @@
 package com.spring.restaurentt.controller;
 
-import com.spring.restaurentt.Configration.Bundle.BundleTranslationService;
+import com.spring.restaurentt.Configration.BundleConfig.BundleMessage;
+import com.spring.restaurentt.Configration.BundleConfig.BundleTranslationService;
 
 import com.spring.restaurentt.Service.CategoryService;
 import com.spring.restaurentt.Validation.OnCreate;
 import com.spring.restaurentt.Validation.OnUpdate;
 import com.spring.restaurentt.controller.vm.CategoryVm;
-import com.spring.restaurentt.controller.vm.ExceptionVm.BundleMessage;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.responses.ApiResponse;
 import io.swagger.v3.oas.annotations.responses.ApiResponses;

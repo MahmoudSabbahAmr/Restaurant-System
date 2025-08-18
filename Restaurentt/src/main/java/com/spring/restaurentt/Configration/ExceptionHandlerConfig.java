@@ -1,6 +1,6 @@
 package com.spring.restaurentt.Configration;
 
-import com.spring.restaurentt.Configration.Bundle.BundleTranslatorService;
+import com.spring.restaurentt.Configration.BundleConfig.BundleTranslatorService;
 import com.spring.restaurentt.Exception.IdNotNullException;
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.http.HttpStatus;

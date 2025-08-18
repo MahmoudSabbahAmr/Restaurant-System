@@ -1,4 +1,4 @@
-package com.spring.restaurentt.Configration;
+package com.spring.restaurentt.Configration.SecurityConfig;
 
 import io.swagger.v3.oas.models.Components;
 import io.swagger.v3.oas.models.OpenAPI;

@@ -1,4 +1,4 @@
-package com.spring.restaurentt.Configration;
+package com.spring.restaurentt.Configration.SecurityConfig;
 
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.userdetails.UserDetails;

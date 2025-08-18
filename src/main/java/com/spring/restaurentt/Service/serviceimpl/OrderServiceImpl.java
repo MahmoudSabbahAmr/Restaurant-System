@@ -1,9 +1,7 @@
 package com.spring.restaurentt.Service.serviceimpl;
 
-import com.spring.restaurentt.Configration.CustomUserDetails;
+import com.spring.restaurentt.Configration.SecurityConfig.CustomUserDetails;
 import com.spring.restaurentt.Exception.SystemException;
-import com.spring.restaurentt.Mapper.OrderMapper;
-import com.spring.restaurentt.Model.DTO.OrderDto;
 import com.spring.restaurentt.Model.entity.Order;
 import com.spring.restaurentt.Model.entity.Product;
 import com.spring.restaurentt.Model.entity.UserEntity;
@@ -11,10 +9,8 @@ import com.spring.restaurentt.Repo.OrderRepo;
 import com.spring.restaurentt.Repo.ProductRepo;
 import com.spring.restaurentt.Repo.UserRepo;
 import com.spring.restaurentt.Service.OrderService;
-import com.spring.restaurentt.controller.vm.OrderVm;
 import com.spring.restaurentt.controller.vm.ProductOrderItemVm;
 import com.spring.restaurentt.controller.vm.RequestOrderVm;
-import com.spring.restaurentt.controller.vm.UserVm;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
@@ -67,7 +63,6 @@ public class OrderServiceImpl implements OrderService {
         double totalPriceDb = 0;
         int totalNumberDb = 0;
 
-        // احسب السعر الإجمالي
         for (ProductOrderItemVm item : requestOrderVm.getProductOrderItemVmList()) {
             for (Product product : productsList) {
                 if (product.getProductId().equals(item.getProductId())) {
@@ -83,7 +78,7 @@ public class OrderServiceImpl implements OrderService {
             throw new SystemException("total.number.is.wrong", HttpStatus.BAD_REQUEST);
         }
         Authentication authentication = SecurityContextHolder.getContext().getAuthentication();
-        CustomUserDetails principal = (CustomUserDetails) authentication.getPrincipal(); // ✅ صح
+        CustomUserDetails principal = (CustomUserDetails) authentication.getPrincipal();
         String username = principal.getUsername();
 
         Optional<UserEntity> user = userRepo.findByUsername(username);

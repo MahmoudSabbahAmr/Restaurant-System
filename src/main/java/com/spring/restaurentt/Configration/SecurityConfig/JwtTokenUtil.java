@@ -1,17 +1,18 @@
-package com.spring.restaurentt.Configration;
+package com.spring.restaurentt.Configration.SecurityConfig;
 
 import com.spring.restaurentt.Exception.SystemException;
 import com.spring.restaurentt.Model.entity.UserEntity;
-import com.spring.restaurentt.controller.vm.UserVm;
-import io.jsonwebtoken.*;
+import io.jsonwebtoken.Claims;
+import io.jsonwebtoken.JwtException;
+import io.jsonwebtoken.Jwts;
+import io.jsonwebtoken.SignatureAlgorithm;
 import io.jsonwebtoken.security.Keys;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Component;
 
-import java.util.Date;
 import java.security.Key;
-import java.util.List;
+import java.util.Date;
 import java.util.stream.Collectors;
 
 @Component

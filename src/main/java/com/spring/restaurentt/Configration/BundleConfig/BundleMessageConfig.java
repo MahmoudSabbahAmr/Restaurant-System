@@ -1,6 +1,5 @@
-package com.spring.restaurentt.Configration;
+package com.spring.restaurentt.Configration.BundleConfig;
 
-import com.spring.restaurentt.Model.DTO.CategoryDto;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.support.ResourceBundleMessageSource;

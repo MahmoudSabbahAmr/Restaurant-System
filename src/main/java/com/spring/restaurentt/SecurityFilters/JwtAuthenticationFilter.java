@@ -1,8 +1,7 @@
-package com.spring.restaurentt.filters;
+package com.spring.restaurentt.SecurityFilters;
 
-import com.spring.restaurentt.Configration.CustomUserDetailsService;
-import com.spring.restaurentt.Configration.JwtTokenUtil;
-import com.spring.restaurentt.Configration.SecurityConfig;
+import com.spring.restaurentt.Configration.SecurityConfig.CustomUserDetailsService;
+import com.spring.restaurentt.Configration.SecurityConfig.JwtTokenUtil;
 import io.jsonwebtoken.Claims;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
@@ -17,8 +16,6 @@ import org.springframework.stereotype.Component;
 import org.springframework.web.filter.OncePerRequestFilter;
 
 import java.io.IOException;
-import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.List;
 
 @Component

@@ -1,31 +1,26 @@
 package com.spring.restaurentt.Service.serviceimpl;
 
-import com.spring.restaurentt.Configration.JwtTokenUtil;
+import com.spring.restaurentt.Configration.SecurityConfig.JwtTokenUtil;
 import com.spring.restaurentt.Exception.SystemException;
 import com.spring.restaurentt.Mapper.UserMapper;
 import com.spring.restaurentt.Model.DTO.RoleDto;
-import com.spring.restaurentt.Model.DTO.UserDetailsDto;
 import com.spring.restaurentt.Model.DTO.UserDto;
 import com.spring.restaurentt.Model.entity.RoleEntity;
 import com.spring.restaurentt.Model.entity.UserDetails;
 import com.spring.restaurentt.Model.entity.UserEntity;
 import com.spring.restaurentt.Model.requestandresponse.LoginRequest;
-import com.spring.restaurentt.Model.requestandresponse.SignUpRequest;
 import com.spring.restaurentt.Model.requestandresponse.TokenResponse;
 import com.spring.restaurentt.Repo.RoleRepo;
 import com.spring.restaurentt.Repo.UserRepo;
 import com.spring.restaurentt.Service.UserService;
 import com.spring.restaurentt.controller.vm.UserVm;
 import lombok.RequiredArgsConstructor;
-import org.apache.catalina.User;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
-import javax.management.relation.Role;
 import java.util.List;
-import java.util.Set;
 import java.util.stream.Collectors;
 
 
@@ -125,4 +120,11 @@ public class UserServiceImpl  implements UserService {
     }
 
 
-}
+
+
+
+
+    }
+
+
+
